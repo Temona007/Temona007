@@ -19,30 +19,33 @@ My focus is building scalable web applications, integrating AI into existing pro
 
 ### 🛠️ Technology Stack
 
-**Frontend**
-- React.js, Next.js, JavaScript, TypeScript
-- HTML5, CSS3, Tailwind CSS
 
-**Backend**
-- Node.js, Fastify, Express.js
-- REST APIs, WebSockets
+## 🛠️ Tech Stack
 
-**AI & Automation**
-- OpenAI API, GPT, Realtime API
-- LangChain, RAG, Vector Databases
-- AI Agents, n8n, GoHighLevel
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&perline=8)](https://skillicons.dev)
 
-**Databases & Backend Services**
-- PostgreSQL, Supabase, Firebase
-- Firestore, Airtable
+### Backend
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,python,php&perline=8)](https://skillicons.dev)
+
+### Databases & Backend Services
+[![Databases](https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase,redis&perline=8)](https://skillicons.dev)
+
+### AI & Automation
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/GoHighLevel-000000?style=for-the-badge" />
+</p>
+
+### Cloud & Tools
+[![Tools](https://skillicons.dev/icons?i=docker,git,github,vercel,gcp,postman,vscode,wordpress&perline=8)](https://skillicons.dev)
+
 
 **CMS & Platforms**
 - WordPress, Custom WordPress Plugins
 - GoHighLevel
-
-**Cloud & Deployment**
-- Vercel, Netlify, Render
-- Google Cloud, Docker, Git
 
 ### 💡 Selected Areas of Work
 
